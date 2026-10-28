@@ -19,3 +19,4 @@ jobs:
     uses: T2PeNBiX99wcoxKv3A4g/Release-Workflows/.github/workflows/python_uv_release.yml@main
     with:
       filename: Hard-Link-Files
+    secrets: inherit
