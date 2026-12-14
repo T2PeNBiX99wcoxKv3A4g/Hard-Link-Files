@@ -1,16 +1,22 @@
 # Changelog
 
-## [unreleased]
+## [0.0.12](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/compare/v0.0.11..v0.0.12) - 2026-12-14
 
 ### ⚙️ Miscellaneous Tasks
 
+- *(dependabot)* Align the auto-merge caller with the shared definition - ([9cecb14](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/9cecb14ac8046000409a7037f1a7d1c00de7a9bb))
+- Inherit secrets in reusable workflow calls - ([6b79311](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/6b79311f4be5e5ea6438811ac7d1396fc5a64d08))
 - Remove placeholder file `tmp` - ([0896fc2](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/0896fc2234f90d2c53abbe61d07823be4c84d10a))
 - Add placeholder file `tmp` - ([17c3530](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/17c3530bd1f4b8b9a430dd0e0ae14446d7039b39))
 
 ### Action
 
+- Update version in `pyproject.toml` and update `CHANGELOG.md` - ([ccd7c92](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/ccd7c9286a8a732d98edb2474493ed2985451b48))
 - Update version in `pyproject.toml` and update `CHANGELOG.md` - ([a883c6e](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/commit/a883c6eba8b1183084f73e65c7cd6a0379b8a3c9))
 
+## New Contributors ❤️
+
+* @opencode-agent[bot] made their first contribution
 
 ## [0.0.11](https://github.com/T2PeNBiX99wcoxKv3A4g/Hard-Link-Files/compare/v0.0.10..v0.0.11) - 2026-09-16
 
