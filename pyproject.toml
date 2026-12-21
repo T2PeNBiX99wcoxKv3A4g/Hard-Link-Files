@@ -6,7 +6,7 @@ requires-python = ">=3.14"
 dependencies = [
     "cx-freeze==8.8.0",
     "icecream>=2.2.0",
-    "typer==0.29.3",
+    "typer==0.29.4",
 ]
 
 [[tool.cxfreeze.executables]]
